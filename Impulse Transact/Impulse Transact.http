@@ -1,0 +1,128 @@
+GET http://localhost:5072/api/users
+
+###
+GET http://localhost:5072/api/users/E55D501B-ED9D-42A3-B6F8-BC984A40AEE6
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": "damolajimoh100@gmail.com",
+  "firstName": "Damola",
+  "LastName": "Jimoh",
+  "CreateAccountRequest": {
+    "CurrencyType" : 1,
+    "AccountType": 0
+  }
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": "john123Doe@proton.me",
+  "firstName": "John",
+  "LastName": "Doe",
+  "CreateAccountRequest" : {
+    "CurrencyType" : 1,
+    "AccountType": 2
+  }
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": "jane1234Doe@proton.me",
+  "firstName": "Jane",
+  "LastName": "Doe",
+  "CreateAccountRequest" : {
+    "CurrencyType" : 1,
+    "AccountType": 2
+  }
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": "john123Doe@proton.me",
+  "firstName": "John",
+  "LastName": "Doe",
+  "CreateAccountRequest" : {
+    "CurrencyType" : 1,
+    "AccountType": 2
+  }
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": "john123Doe@proton.me",
+  "firstName": "John",
+  "LastName": "Doe",
+  "CreateAccountRequest" : {
+    "CurrencyType" : null,
+    "AccountType": 2
+  }
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": null,
+  "firstName": "John",
+  "LastName": "Doe",
+  "CreateAccountRequest" : {
+    "CurrencyType" : null,
+    "AccountType": 2
+  }
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "LastName": "Doe"
+}
+
+###
+POST http://localhost:5072/api/users
+Content-Type: application/json
+
+{
+  "email": "Lionajohn100@gmail.com",
+  "firstName": "Liona",
+  "LastName": "John"
+}
+
+###
+PATCH http://localhost:5072/api/users/7f719e1c-59e7-4961-b348-a6a0e028ef6b
+Content-Type: application/json
+
+{
+  "LastName": "Genoa"
+}
+
+###
+PUT http://localhost:5072/api/users/7f719e1c-59e7-4961-b348-a6a0e028ef6b
+Content-Type: application/json
+
+{
+  "firstName": "Canary",
+  "LastName": "Genoa"
+}
+
+###
+DELETE http://localhost:5072/api/users/7f719e1c-59e7-4961-b348-a6a0e028ef6b
+
